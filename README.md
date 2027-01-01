@@ -31,6 +31,8 @@ extracurricular activities.
 | **Presentations** (`ppt/`) | Slide decks (Korean & English) |
 
 ### Project highlights
+- **Hanwha Systems** — Unmanned surface vehicle software (LLM-based mission
+  assignment, UMAA/DDS and ROS 2 interfaces)
 - **SECERN AI (formerly CUBOX)** — Smart Monitoring System, Korean LLM, SeeU Track,
   Face Recognition, SeeU ID, Gumi MetaVerse, Tanzania SmartGate
 - **Robotics & Automation Lab, Texas A&M** — Traffic Sign Detection (Master's thesis)
