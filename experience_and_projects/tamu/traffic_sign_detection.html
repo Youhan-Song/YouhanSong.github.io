@@ -104,7 +104,7 @@
 										<li>
 											<a href="../../experience_and_projects/project_hanwha_systems.html">Hanwha Systems &hellip;</a>
 											<ul>
-												<li><a href="../../experience_and_projects/project_hanwha_systems.html">Unmanned Surface Vehicle Software</a></li>
+												<li><a href="../../experience_and_projects/project_hanwha_systems.html">Unmanned Systems R&amp;D</a></li>
 											</ul>
 										</li>
 										<li>
@@ -352,13 +352,6 @@
 							</p>
 						</div>
 
-						<!-- IMAGE PLACEHOLDER: Dataset sample images showing different classes -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> Dataset sample images showing examples of each class
-								<br><small>(Speed limit signs, stop sign, traffic lights in various conditions)</small>
-							</p>
-						</div>
 					</section>
 
 					<hr>
@@ -380,14 +373,6 @@
 							<li><strong>Neck:</strong> Feature aggregation using PAFPN structure with SPPCSPC and ELAN-H modules</li>
 							<li><strong>Head:</strong> Detection output producing class probabilities, confidence scores, and bounding boxes</li>
 						</ul>
-
-						<!-- IMAGE PLACEHOLDER: YOLOv7 Architecture Diagram -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> YOLOv7 Architecture Diagram (Figure 5.2 or 5.6 from thesis)
-								<br><small>(Showing Backbone → Neck → Head pipeline with modified activation functions)</small>
-							</p>
-						</div>
 
 						<h3>Activation Function Optimization: SiLU to ELU</h3>
 
@@ -418,14 +403,6 @@ ELU(x) = x,              if x > 0
 ELU(x) = α(e^x - 1),     if x ≤ 0  (α = 1.0)
 Preserves gradient flow for negative inputs</pre>
 							</div>
-						</div>
-
-						<!-- IMAGE PLACEHOLDER: Activation Function Comparison Graphs -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> SiLU vs ELU Activation Function Graphs (Figure 5.4 &amp; 5.5 from thesis)
-								<br><small>(Side-by-side comparison showing function curves and their derivatives)</small>
-							</p>
 						</div>
 
 						<h4>Key Benefits of ELU</h4>
@@ -482,14 +459,6 @@ Preserves gradient flow for negative inputs</pre>
 								</tr>
 							</tbody>
 						</table>
-
-						<!-- IMAGE PLACEHOLDER: Training Curves -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> Training Loss &amp; Precision-Recall Curves (Figure 9.3 &amp; 9.4 from thesis)
-								<br><small>(Comparison of loss convergence and PR curves between Original and Modified models)</small>
-							</p>
-						</div>
 
 						<h3>Per-Class Performance (Modified Model)</h3>
 						<table class="metrics-table">
@@ -558,14 +527,6 @@ Preserves gradient flow for negative inputs</pre>
 							*Yellow light shows lower performance due to limited dataset size and shape variations (vertical/horizontal light configurations).
 						</p>
 
-						<!-- IMAGE PLACEHOLDER: Confusion Matrix -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> Confusion Matrix (Figure B.1 from thesis)
-								<br><small>(Shows per-class classification accuracy and confusion patterns)</small>
-							</p>
-						</div>
-
 						<h3>Qualitative Improvements in Real-Time Testing</h3>
 						<div class="problem-solution">
 							<div class="solution-box">
@@ -600,13 +561,6 @@ Preserves gradient flow for negative inputs</pre>
 							</div>
 						</div>
 
-						<!-- IMAGE PLACEHOLDER: Real-time Detection Comparison -->
-						<div style="background: #edf2f7; border: 2px dashed #a0aec0; border-radius: 8px; padding: 30px; text-align: center; margin: 20px 0;">
-							<p style="color: #718096; margin: 0;">
-								<strong>📷 Suggested Image:</strong> Real-Time Detection Comparison (Figure 9.8, 9.9, 9.11 from thesis)
-								<br><small>(Side-by-side: Original (left) vs Modified (right) showing distant traffic light detection)</small>
-							</p>
-						</div>
 					</section>
 
 					<hr>
